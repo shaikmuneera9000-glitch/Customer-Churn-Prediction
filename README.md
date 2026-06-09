@@ -1,0 +1,1 @@
+This project focuses on predicting whether a customer will churn (leave the service) or stay using Machine Learning techniques. The model is trained on customer data and helps businesses identify at-risk customers early.
